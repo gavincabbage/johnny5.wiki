@@ -1,4 +1,4 @@
-# Arduino
+**Arduino**
 
 [Controlling the speed of DC motors with L293D](http://hardwarefun.com/tutorials/controlling-speed-of-dc-motors-using-arduino)
 
