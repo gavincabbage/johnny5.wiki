@@ -5,8 +5,8 @@ Used instructions found here: https://www.raspberrypi.org/documentation/installa
 Configured via `raspi-config` on initial boot:
 - Ran Expand Filesystem to ensure the entire SD card was available to the OS
 - Internationalization Options
-  - Set Locale to "en_US.UTF-8"
-  - Set Timezone to "US" > "Eastern"
+  - Set Locale to `en_US.UTF-8`
+  - Set Timezone to `US` > `Eastern`
 - Enabled the Rasperry Pi Camera
 - Advanced Settings
   - Enabled I2C
