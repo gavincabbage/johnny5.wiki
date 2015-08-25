@@ -28,3 +28,21 @@ Created new user named `johnny` and added to sudoers file using `visudo`.
 
 Left default `pi` user as backup.
 
+**Had some trouble getting I2C working**
+
+Added the following two lines to `/etc/modules`.
+```
+i2c-bcm2708
+i2c-dev
+```
+
+Checked that there was no `/etc/modprobe.d/raspi-blacklist.txt` file blacklisting I2C.
+
+Added/uncommented the following two lines in `/boot/config.txt`.
+```
+dtparam=i2c1=on
+dtparam=i2c_arm=on
+```
+
+Installed `i2c-tools` and `python-smbus` with `apt-get`.
+
