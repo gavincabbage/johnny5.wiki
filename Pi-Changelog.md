@@ -54,5 +54,5 @@ Installed `virtualenv` with `pip`.
 
 Installed `screen` with `apt-get`.
 
-Additional changes described in issue #1
+Additional changes described in issue [#1](//github.com/user/project/issues/1).
 
