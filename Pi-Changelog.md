@@ -46,3 +46,11 @@ dtparam=i2c_arm=on
 
 Installed `i2c-tools` and `python-smbus` with `apt-get`.
 
+**Setting up feed and test page**
+
+Installed `python-pip` with `apt-get`.
+
+Installed `virtualenv` with `pip`.
+
+Installed `screen` with `apt-get`.
+
