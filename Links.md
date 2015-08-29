@@ -7,3 +7,5 @@
 **Pi**
 
 [Go cross-compilation](http://dave.cheney.net/2015/08/22/cross-compilation-with-go-1-5)
+
+[Python image processing](http://www.pyimagesearch.com/2015/06/01/home-surveillance-and-motion-detection-with-the-raspberry-pi-python-and-opencv/)
