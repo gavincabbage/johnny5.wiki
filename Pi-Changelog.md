@@ -56,7 +56,9 @@ Installed `screen` with `apt-get`.
 
 Additional changes described in issue [#1](//github.com/user/project/issues/1).
 
-**Installed OpenCV 3.0**
+**Installed OpenCV**
 
 Used [these instructions](http://www.pyimagesearch.com/2015/07/27/installing-opencv-3-0-for-both-python-2-7-and-python-3-on-your-raspberry-pi-2/).
+
+Installing version didn't work, so I [installed version 2](http://www.pyimagesearch.com/2015/02/23/install-opencv-and-python-on-your-raspberry-pi-2-and-b/).
 
