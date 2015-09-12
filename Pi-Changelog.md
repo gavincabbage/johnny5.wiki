@@ -62,3 +62,11 @@ Used [these instructions](http://www.pyimagesearch.com/2015/07/27/installing-ope
 
 Installing version didn't work, so I [installed version 2](http://www.pyimagesearch.com/2015/02/23/install-opencv-and-python-on-your-raspberry-pi-2-and-b/).
 
+**Prevent USB Wifi Dongle from Sleeping**
+
+Add the following line to `/etc/modprobe.d/8192cu.conf`.
+
+```
+options 8192cu rtw_power_mgnt=0 rtw_enusbss=0
+```
+
