@@ -76,3 +76,5 @@ options 8192cu rtw_power_mgnt=0 rtw_enusbss=0
 sudo apt-get install nodejs npm
 sudo npm install bower -g
 ```
+
+Fixed with answer [here](http://stackoverflow.com/questions/26630831/npm-install-g-grunt-cli-failed-in-linux)
