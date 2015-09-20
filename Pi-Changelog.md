@@ -74,5 +74,5 @@ options 8192cu rtw_power_mgnt=0 rtw_enusbss=0
 
 ```
 sudo apt-get install nodejs npm
-sudo npm install -g bower
+sudo npm install bower -g
 ```
