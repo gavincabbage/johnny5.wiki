@@ -70,3 +70,8 @@ Add the following line to `/etc/modprobe.d/8192cu.conf`.
 options 8192cu rtw_power_mgnt=0 rtw_enusbss=0
 ```
 
+**Install Node**
+
+```
+sudo apt-get install nodejs npm
+```
