@@ -70,8 +70,9 @@ Add the following line to `/etc/modprobe.d/8192cu.conf`.
 options 8192cu rtw_power_mgnt=0 rtw_enusbss=0
 ```
 
-**Install Node**
+**Install Node and Bower**
 
 ```
 sudo apt-get install nodejs npm
+sudo npm install -g bower
 ```
