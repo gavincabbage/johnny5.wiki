@@ -72,9 +72,4 @@ options 8192cu rtw_power_mgnt=0 rtw_enusbss=0
 
 **Install Node and Bower**
 
-```
-sudo apt-get install nodejs npm
-sudo npm install bower -g
-```
-
-Fixed with answer [here](http://stackoverflow.com/questions/26630831/npm-install-g-grunt-cli-failed-in-linux).
+This was total nonsense, but after days of trying in vain I got `nvm` installed and `johnny5/web` running on Node v0.12.7 on the Pi. But now you can run `/usr/.nvm/nvm.sh` in order to use `nvm`.
