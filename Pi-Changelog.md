@@ -54,7 +54,7 @@ Installed `virtualenv` with `pip`.
 
 Installed `screen` with `apt-get`.
 
-Additional changes described in issue [#1](//github.com/user/project/issues/1).
+Additional changes described in issue [#1](https://github.com/gavincabbage/johnny5/issues/1).
 
 ##Installed OpenCV
 
