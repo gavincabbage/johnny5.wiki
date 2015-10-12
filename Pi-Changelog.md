@@ -73,5 +73,3 @@ options 8192cu rtw_power_mgnt=0 rtw_enusbss=0
 ##Install Node and Bower
 
 This was total nonsense, but after days of trying in vain I got `nvm` installed and `johnny5/web` running on Node v0.12.7 on the Pi. But now you can run `/usr/.nvm/nvm.sh` in order to use `nvm`.
-
-###Install Monit
